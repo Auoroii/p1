@@ -1,0 +1,101 @@
+seed: 42
+device: auto
+
+dataset:
+  name: kemocon
+  root: datasets/K-EmoCon
+  audio_dir: datasets/K-EmoCon/debate_audios
+  annotation_root: datasets/K-EmoCon/emotion_annotations
+  metadata_dir: datasets/K-EmoCon/metadata
+  annotation_perspective: mean_three
+  emotion_threshold: 3.0
+  segment_seconds: 5
+  sample_rate: 16000
+
+speaker_filter:
+  enabled: true
+  activity_csv: data/kemocon/speaker_activity.csv
+  use_separated_audio: true
+  separated_audio_dir: datasets/K-EmoCon/pre_audio
+  energy_threshold: 1.0e-4
+  frame_seconds: 0.1
+  min_target_ratio: 0.60
+  max_partner_ratio: 0.20
+  allow_unfiltered_debug: false
+
+split:
+  # project2-style: split individual 5-second segments within each joint class
+  method: stratified_ratio
+  train_ratio: 0.70
+  val_ratio: 0.15
+  test_ratio: 0.15
+  seed: 42
+
+manifest:
+  output_dir: data/kemocon/manifests
+
+data:
+  batch_size: 32
+  num_workers: 8
+  pin_memory: true
+  persistent_workers: true
+  prefetch_factor: 2
+
+noise:
+  enabled: false
+  always_add_noise: true
+  root: datasets/noise
+  classes:
+    babble: datasets/noise/babble.wav
+    f16: datasets/noise/f16.wav
+    factory1: datasets/noise/factory1.wav
+    hfchannel: datasets/noise/hfchannel.wav
+    volvo: datasets/noise/volvo.wav
+  snr_values: [-5, 0, 5, 10, 15]
+
+model:
+  encoder_type: wav2vec2
+  pretrained_name: pretrained/wav2vec2-base
+  use_post_wavlm_modules: true
+  noise_layers: [1, 2, 3, 4]
+  emotion_layers: [3, 6, 9, 12]
+  freeze_encoder: true
+  unfreeze_top_n: 0
+  dropout: 0.1
+  hidden_dim: 256
+  noise_condition_dim: 128
+  joint_num_classes: 4
+  noise_classes: 5
+
+train:
+  epochs: 60
+  lr_encoder: 1.0e-5
+  lr_new: 1.0e-4
+  weight_decay: 1.0e-4
+  grad_clip: 1.0
+  lambda_noise: 0.0
+  lambda_snr: 0.0
+  snr_mean: 7.0
+  snr_std: 7.0
+  auto_output_dir: true
+  output_root: checkpoints
+  output_dir: null
+  resume: null
+
+loss:
+  lambda_joint: 1.0
+  lambda_noise: 0.0
+  lambda_snr: 0.0
+  joint_loss_type: focal
+  joint_focal_gamma: 2.0
+  use_joint_class_weights: true
+  joint_class_weights: null
+
+checkpoint:
+  selection_metric: val_joint_macro_f1
+  allow_partial_load: false
+
+logging:
+  save_predictions: true
+  save_confusion_matrices: true
+  save_group_metrics: true

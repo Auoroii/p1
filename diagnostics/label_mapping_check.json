@@ -1,0 +1,948 @@
+{
+  "expected_user_mapping": {
+    "0": "LALV",
+    "1": "HALV",
+    "2": "LAHV",
+    "3": "HAHV"
+  },
+  "actual_code_mapping": {
+    "0": "LALV",
+    "1": "LAHV",
+    "2": "HALV",
+    "3": "HAHV"
+  },
+  "formula": "2 * arousal + valence",
+  "formula_examples": {
+    "a0_v0": 0,
+    "a1_v0": 2,
+    "a0_v1": 1,
+    "a1_v1": 3
+  },
+  "formula_mismatch_count": 0,
+  "manifest_name_mismatch_against_code_count": 0,
+  "expected_vs_actual_name_mismatch_ids": [
+    1,
+    2
+  ],
+  "raw_score_values": {
+    "arousal_raw": [
+      1.7333333333333334,
+      1.8,
+      1.8666666666666665,
+      1.9333333333333331,
+      2.0,
+      2.066666666666667,
+      2.1333333333333333,
+      2.2,
+      2.2666666666666666,
+      2.333333333333333,
+      2.4,
+      2.466666666666667,
+      2.533333333333333,
+      2.6,
+      2.6666666666666665,
+      2.733333333333333,
+      2.8000000000000003,
+      2.8666666666666667,
+      2.9166666666666665,
+      2.9333333333333336,
+      3.0,
+      3.0666666666666664,
+      3.1333333333333333,
+      3.1666666666666665,
+      3.2,
+      3.266666666666667,
+      3.333333333333333,
+      3.4,
+      3.466666666666667,
+      3.533333333333333,
+      3.6,
+      3.6666666666666665,
+      3.733333333333333,
+      3.8,
+      3.8666666666666663,
+      3.9333333333333336,
+      4.0,
+      4.066666666666666,
+      4.133333333333334,
+      4.2
+    ],
+    "valence_raw": [
+      2.0,
+      2.066666666666667,
+      2.2,
+      2.2666666666666666,
+      2.333333333333333,
+      2.4,
+      2.4166666666666665,
+      2.466666666666667,
+      2.533333333333333,
+      2.6,
+      2.6666666666666665,
+      2.733333333333333,
+      2.8000000000000003,
+      2.8666666666666667,
+      2.9333333333333336,
+      3.0,
+      3.0666666666666664,
+      3.1333333333333333,
+      3.1666666666666665,
+      3.2,
+      3.266666666666667,
+      3.333333333333333,
+      3.4,
+      3.466666666666667,
+      3.533333333333333,
+      3.6,
+      3.6666666666666665,
+      3.733333333333333,
+      3.8,
+      3.8666666666666663,
+      3.9333333333333336,
+      4.0,
+      4.066666666666666,
+      4.266666666666667,
+      4.333333333333333
+    ]
+  },
+  "binary_values": {
+    "arousal": [
+      0,
+      1
+    ],
+    "valence": [
+      0,
+      1
+    ],
+    "joint_label": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "sample_examples": {
+    "train": [
+      {
+        "sample_id": "p1.p2_pid1_seg023",
+        "arousal_raw": 2.9333333333333336,
+        "valence_raw": 3.4,
+        "arousal": 0,
+        "valence": 1,
+        "joint_name": "LAHV",
+        "joint_label": 1
+      },
+      {
+        "sample_id": "p1.p2_pid1_seg025",
+        "arousal_raw": 2.9333333333333336,
+        "valence_raw": 3.333333333333333,
+        "arousal": 0,
+        "valence": 1,
+        "joint_name": "LAHV",
+        "joint_label": 1
+      },
+      {
+        "sample_id": "p1.p2_pid1_seg026",
+        "arousal_raw": 2.9333333333333336,
+        "valence_raw": 3.4,
+        "arousal": 0,
+        "valence": 1,
+        "joint_name": "LAHV",
+        "joint_label": 1
+      },
+      {
+        "sample_id": "p1.p2_pid1_seg027",
+        "arousal_raw": 3.2,
+        "valence_raw": 3.0666666666666664,
+        "arousal": 1,
+        "valence": 1,
+        "joint_name": "HAHV",
+        "joint_label": 3
+      },
+      {
+        "sample_id": "p1.p2_pid1_seg029",
+        "arousal_raw": 3.2,
+        "valence_raw": 3.0,
+        "arousal": 1,
+        "valence": 1,
+        "joint_name": "HAHV",
+        "joint_label": 3
+      },
+      {
+        "sample_id": "p1.p2_pid1_seg031",
+        "arousal_raw": 2.6666666666666665,
+        "valence_raw": 3.4,
+        "arousal": 0,
+        "valence": 1,
+        "joint_name": "LAHV",
+        "joint_label": 1
+      },
+      {
+        "sample_id": "p1.p2_pid1_seg032",
+        "arousal_raw": 2.8000000000000003,
+        "valence_raw": 3.333333333333333,
+        "arousal": 0,
+        "valence": 1,
+        "joint_name": "LAHV",
+        "joint_label": 1
+      },
+      {
+        "sample_id": "p1.p2_pid1_seg033",
+        "arousal_raw": 2.8000000000000003,
+        "valence_raw": 3.4,
+        "arousal": 0,
+        "valence": 1,
+        "joint_name": "LAHV",
+        "joint_label": 1
+      },
+      {
+        "sample_id": "p1.p2_pid1_seg034",
+        "arousal_raw": 2.8000000000000003,
+        "valence_raw": 3.4,
+        "arousal": 0,
+        "valence": 1,
+        "joint_name": "LAHV",
+        "joint_label": 1
+      },
+      {
+        "sample_id": "p1.p2_pid1_seg036",
+        "arousal_raw": 2.733333333333333,
+        "valence_raw": 3.4,
+        "arousal": 0,
+        "valence": 1,
+        "joint_name": "LAHV",
+        "joint_label": 1
+      },
+      {
+        "sample_id": "p1.p2_pid1_seg037",
+        "arousal_raw": 2.733333333333333,
+        "valence_raw": 3.4,
+        "arousal": 0,
+        "valence": 1,
+        "joint_name": "LAHV",
+        "joint_label": 1
+      },
+      {
+        "sample_id": "p1.p2_pid1_seg038",
+        "arousal_raw": 2.733333333333333,
+        "valence_raw": 3.0666666666666664,
+        "arousal": 0,
+        "valence": 1,
+        "joint_name": "LAHV",
+        "joint_label": 1
+      },
+      {
+        "sample_id": "p1.p2_pid1_seg068",
+        "arousal_raw": 3.0,
+        "valence_raw": 3.0,
+        "arousal": 1,
+        "valence": 1,
+        "joint_name": "HAHV",
+        "joint_label": 3
+      },
+      {
+        "sample_id": "p1.p2_pid1_seg069",
+        "arousal_raw": 2.9333333333333336,
+        "valence_raw": 3.0666666666666664,
+        "arousal": 0,
+        "valence": 1,
+        "joint_name": "LAHV",
+        "joint_label": 1
+      },
+      {
+        "sample_id": "p1.p2_pid1_seg070",
+        "arousal_raw": 2.9333333333333336,
+        "valence_raw": 3.0666666666666664,
+        "arousal": 0,
+        "valence": 1,
+        "joint_name": "LAHV",
+        "joint_label": 1
+      },
+      {
+        "sample_id": "p1.p2_pid1_seg071",
+        "arousal_raw": 3.4,
+        "valence_raw": 3.0666666666666664,
+        "arousal": 1,
+        "valence": 1,
+        "joint_name": "HAHV",
+        "joint_label": 3
+      },
+      {
+        "sample_id": "p1.p2_pid1_seg072",
+        "arousal_raw": 3.333333333333333,
+        "valence_raw": 3.0666666666666664,
+        "arousal": 1,
+        "valence": 1,
+        "joint_name": "HAHV",
+        "joint_label": 3
+      },
+      {
+        "sample_id": "p1.p2_pid1_seg073",
+        "arousal_raw": 3.266666666666667,
+        "valence_raw": 3.0666666666666664,
+        "arousal": 1,
+        "valence": 1,
+        "joint_name": "HAHV",
+        "joint_label": 3
+      },
+      {
+        "sample_id": "p1.p2_pid1_seg075",
+        "arousal_raw": 3.2,
+        "valence_raw": 3.0666666666666664,
+        "arousal": 1,
+        "valence": 1,
+        "joint_name": "HAHV",
+        "joint_label": 3
+      },
+      {
+        "sample_id": "p1.p2_pid1_seg078",
+        "arousal_raw": 3.2,
+        "valence_raw": 3.0666666666666664,
+        "arousal": 1,
+        "valence": 1,
+        "joint_name": "HAHV",
+        "joint_label": 3
+      },
+      {
+        "sample_id": "p1.p2_pid1_seg079",
+        "arousal_raw": 3.2,
+        "valence_raw": 3.0666666666666664,
+        "arousal": 1,
+        "valence": 1,
+        "joint_name": "HAHV",
+        "joint_label": 3
+      },
+      {
+        "sample_id": "p1.p2_pid1_seg080",
+        "arousal_raw": 3.2,
+        "valence_raw": 3.0666666666666664,
+        "arousal": 1,
+        "valence": 1,
+        "joint_name": "HAHV",
+        "joint_label": 3
+      },
+      {
+        "sample_id": "p1.p2_pid1_seg081",
+        "arousal_raw": 3.2,
+        "valence_raw": 3.0666666666666664,
+        "arousal": 1,
+        "valence": 1,
+        "joint_name": "HAHV",
+        "joint_label": 3
+      },
+      {
+        "sample_id": "p1.p2_pid1_seg082",
+        "arousal_raw": 3.2,
+        "valence_raw": 3.466666666666667,
+        "arousal": 1,
+        "valence": 1,
+        "joint_name": "HAHV",
+        "joint_label": 3
+      },
+      {
+        "sample_id": "p1.p2_pid1_seg083",
+        "arousal_raw": 2.466666666666667,
+        "valence_raw": 3.1333333333333333,
+        "arousal": 0,
+        "valence": 1,
+        "joint_name": "LAHV",
+        "joint_label": 1
+      },
+      {
+        "sample_id": "p1.p2_pid1_seg085",
+        "arousal_raw": 2.466666666666667,
+        "valence_raw": 3.1333333333333333,
+        "arousal": 0,
+        "valence": 1,
+        "joint_name": "LAHV",
+        "joint_label": 1
+      },
+      {
+        "sample_id": "p1.p2_pid1_seg112",
+        "arousal_raw": 3.1333333333333333,
+        "valence_raw": 3.0,
+        "arousal": 1,
+        "valence": 1,
+        "joint_name": "HAHV",
+        "joint_label": 3
+      },
+      {
+        "sample_id": "p1.p2_pid1_seg114",
+        "arousal_raw": 3.1333333333333333,
+        "valence_raw": 3.0,
+        "arousal": 1,
+        "valence": 1,
+        "joint_name": "HAHV",
+        "joint_label": 3
+      },
+      {
+        "sample_id": "p1.p2_pid1_seg119",
+        "arousal_raw": 3.0666666666666664,
+        "valence_raw": 3.0,
+        "arousal": 1,
+        "valence": 1,
+        "joint_name": "HAHV",
+        "joint_label": 3
+      },
+      {
+        "sample_id": "p1.p2_pid1_seg120",
+        "arousal_raw": 3.0666666666666664,
+        "valence_raw": 3.333333333333333,
+        "arousal": 1,
+        "valence": 1,
+        "joint_name": "HAHV",
+        "joint_label": 3
+      }
+    ],
+    "val": [
+      {
+        "sample_id": "p1.p2_pid1_seg028",
+        "arousal_raw": 3.0666666666666664,
+        "valence_raw": 3.0666666666666664,
+        "arousal": 1,
+        "valence": 1,
+        "joint_name": "HAHV",
+        "joint_label": 3
+      },
+      {
+        "sample_id": "p1.p2_pid1_seg035",
+        "arousal_raw": 2.733333333333333,
+        "valence_raw": 3.4,
+        "arousal": 0,
+        "valence": 1,
+        "joint_name": "LAHV",
+        "joint_label": 1
+      },
+      {
+        "sample_id": "p1.p2_pid1_seg039",
+        "arousal_raw": 2.4,
+        "valence_raw": 3.1333333333333333,
+        "arousal": 0,
+        "valence": 1,
+        "joint_name": "LAHV",
+        "joint_label": 1
+      },
+      {
+        "sample_id": "p1.p2_pid1_seg040",
+        "arousal_raw": 2.733333333333333,
+        "valence_raw": 3.0666666666666664,
+        "arousal": 0,
+        "valence": 1,
+        "joint_name": "LAHV",
+        "joint_label": 1
+      },
+      {
+        "sample_id": "p1.p2_pid1_seg074",
+        "arousal_raw": 3.266666666666667,
+        "valence_raw": 3.0666666666666664,
+        "arousal": 1,
+        "valence": 1,
+        "joint_name": "HAHV",
+        "joint_label": 3
+      },
+      {
+        "sample_id": "p1.p2_pid1_seg084",
+        "arousal_raw": 2.466666666666667,
+        "valence_raw": 3.1333333333333333,
+        "arousal": 0,
+        "valence": 1,
+        "joint_name": "LAHV",
+        "joint_label": 1
+      },
+      {
+        "sample_id": "p1.p2_pid1_seg113",
+        "arousal_raw": 3.1333333333333333,
+        "valence_raw": 3.0,
+        "arousal": 1,
+        "valence": 1,
+        "joint_name": "HAHV",
+        "joint_label": 3
+      },
+      {
+        "sample_id": "p1.p2_pid1_seg118",
+        "arousal_raw": 3.0,
+        "valence_raw": 3.0,
+        "arousal": 1,
+        "valence": 1,
+        "joint_name": "HAHV",
+        "joint_label": 3
+      },
+      {
+        "sample_id": "p1.p2_pid1_seg152",
+        "arousal_raw": 3.333333333333333,
+        "valence_raw": 3.0,
+        "arousal": 1,
+        "valence": 1,
+        "joint_name": "HAHV",
+        "joint_label": 3
+      },
+      {
+        "sample_id": "p1.p2_pid1_seg154",
+        "arousal_raw": 3.333333333333333,
+        "valence_raw": 3.333333333333333,
+        "arousal": 1,
+        "valence": 1,
+        "joint_name": "HAHV",
+        "joint_label": 3
+      },
+      {
+        "sample_id": "p1.p2_pid1_seg158",
+        "arousal_raw": 3.0666666666666664,
+        "valence_raw": 3.2,
+        "arousal": 1,
+        "valence": 1,
+        "joint_name": "HAHV",
+        "joint_label": 3
+      },
+      {
+        "sample_id": "p1.p2_pid2_seg008",
+        "arousal_raw": 3.333333333333333,
+        "valence_raw": 3.0666666666666664,
+        "arousal": 1,
+        "valence": 1,
+        "joint_name": "HAHV",
+        "joint_label": 3
+      },
+      {
+        "sample_id": "p1.p2_pid2_seg011",
+        "arousal_raw": 3.1333333333333333,
+        "valence_raw": 3.0666666666666664,
+        "arousal": 1,
+        "valence": 1,
+        "joint_name": "HAHV",
+        "joint_label": 3
+      },
+      {
+        "sample_id": "p1.p2_pid2_seg013",
+        "arousal_raw": 3.1333333333333333,
+        "valence_raw": 3.0666666666666664,
+        "arousal": 1,
+        "valence": 1,
+        "joint_name": "HAHV",
+        "joint_label": 3
+      },
+      {
+        "sample_id": "p1.p2_pid2_seg018",
+        "arousal_raw": 3.1333333333333333,
+        "valence_raw": 3.0,
+        "arousal": 1,
+        "valence": 1,
+        "joint_name": "HAHV",
+        "joint_label": 3
+      },
+      {
+        "sample_id": "p1.p2_pid2_seg020",
+        "arousal_raw": 2.466666666666667,
+        "valence_raw": 2.6666666666666665,
+        "arousal": 0,
+        "valence": 0,
+        "joint_name": "LALV",
+        "joint_label": 0
+      },
+      {
+        "sample_id": "p1.p2_pid2_seg050",
+        "arousal_raw": 3.466666666666667,
+        "valence_raw": 3.266666666666667,
+        "arousal": 1,
+        "valence": 1,
+        "joint_name": "HAHV",
+        "joint_label": 3
+      },
+      {
+        "sample_id": "p1.p2_pid2_seg052",
+        "arousal_raw": 3.4,
+        "valence_raw": 3.266666666666667,
+        "arousal": 1,
+        "valence": 1,
+        "joint_name": "HAHV",
+        "joint_label": 3
+      },
+      {
+        "sample_id": "p1.p2_pid2_seg059",
+        "arousal_raw": 3.333333333333333,
+        "valence_raw": 3.333333333333333,
+        "arousal": 1,
+        "valence": 1,
+        "joint_name": "HAHV",
+        "joint_label": 3
+      },
+      {
+        "sample_id": "p1.p2_pid2_seg091",
+        "arousal_raw": 3.0,
+        "valence_raw": 3.0,
+        "arousal": 1,
+        "valence": 1,
+        "joint_name": "HAHV",
+        "joint_label": 3
+      },
+      {
+        "sample_id": "p1.p2_pid2_seg092",
+        "arousal_raw": 3.0,
+        "valence_raw": 3.0,
+        "arousal": 1,
+        "valence": 1,
+        "joint_name": "HAHV",
+        "joint_label": 3
+      },
+      {
+        "sample_id": "p1.p2_pid2_seg096",
+        "arousal_raw": 3.0,
+        "valence_raw": 3.333333333333333,
+        "arousal": 1,
+        "valence": 1,
+        "joint_name": "HAHV",
+        "joint_label": 3
+      },
+      {
+        "sample_id": "p1.p2_pid2_seg098",
+        "arousal_raw": 2.8666666666666667,
+        "valence_raw": 3.0,
+        "arousal": 0,
+        "valence": 1,
+        "joint_name": "LAHV",
+        "joint_label": 1
+      },
+      {
+        "sample_id": "p1.p2_pid2_seg104",
+        "arousal_raw": 3.333333333333333,
+        "valence_raw": 3.466666666666667,
+        "arousal": 1,
+        "valence": 1,
+        "joint_name": "HAHV",
+        "joint_label": 3
+      },
+      {
+        "sample_id": "p1.p2_pid2_seg109",
+        "arousal_raw": 2.8666666666666667,
+        "valence_raw": 3.0666666666666664,
+        "arousal": 0,
+        "valence": 1,
+        "joint_name": "LAHV",
+        "joint_label": 1
+      },
+      {
+        "sample_id": "p1.p2_pid2_seg130",
+        "arousal_raw": 3.466666666666667,
+        "valence_raw": 3.0,
+        "arousal": 1,
+        "valence": 1,
+        "joint_name": "HAHV",
+        "joint_label": 3
+      },
+      {
+        "sample_id": "p1.p2_pid2_seg131",
+        "arousal_raw": 3.266666666666667,
+        "valence_raw": 3.0,
+        "arousal": 1,
+        "valence": 1,
+        "joint_name": "HAHV",
+        "joint_label": 3
+      },
+      {
+        "sample_id": "p1.p2_pid2_seg134",
+        "arousal_raw": 3.333333333333333,
+        "valence_raw": 3.0666666666666664,
+        "arousal": 1,
+        "valence": 1,
+        "joint_name": "HAHV",
+        "joint_label": 3
+      },
+      {
+        "sample_id": "p11.p12_pid11_seg026",
+        "arousal_raw": 2.6666666666666665,
+        "valence_raw": 3.0666666666666664,
+        "arousal": 0,
+        "valence": 1,
+        "joint_name": "LAHV",
+        "joint_label": 1
+      },
+      {
+        "sample_id": "p11.p12_pid11_seg037",
+        "arousal_raw": 3.2,
+        "valence_raw": 2.9333333333333336,
+        "arousal": 1,
+        "valence": 0,
+        "joint_name": "HALV",
+        "joint_label": 2
+      }
+    ],
+    "test": [
+      {
+        "sample_id": "p1.p2_pid1_seg024",
+        "arousal_raw": 2.9333333333333336,
+        "valence_raw": 3.4,
+        "arousal": 0,
+        "valence": 1,
+        "joint_name": "LAHV",
+        "joint_label": 1
+      },
+      {
+        "sample_id": "p1.p2_pid1_seg030",
+        "arousal_raw": 3.1333333333333333,
+        "valence_raw": 3.0666666666666664,
+        "arousal": 1,
+        "valence": 1,
+        "joint_name": "HAHV",
+        "joint_label": 3
+      },
+      {
+        "sample_id": "p1.p2_pid1_seg076",
+        "arousal_raw": 3.1333333333333333,
+        "valence_raw": 3.0666666666666664,
+        "arousal": 1,
+        "valence": 1,
+        "joint_name": "HAHV",
+        "joint_label": 3
+      },
+      {
+        "sample_id": "p1.p2_pid1_seg077",
+        "arousal_raw": 3.2,
+        "valence_raw": 3.0666666666666664,
+        "arousal": 1,
+        "valence": 1,
+        "joint_name": "HAHV",
+        "joint_label": 3
+      },
+      {
+        "sample_id": "p1.p2_pid1_seg111",
+        "arousal_raw": 3.0666666666666664,
+        "valence_raw": 3.0,
+        "arousal": 1,
+        "valence": 1,
+        "joint_name": "HAHV",
+        "joint_label": 3
+      },
+      {
+        "sample_id": "p1.p2_pid1_seg115",
+        "arousal_raw": 3.0666666666666664,
+        "valence_raw": 3.0,
+        "arousal": 1,
+        "valence": 1,
+        "joint_name": "HAHV",
+        "joint_label": 3
+      },
+      {
+        "sample_id": "p1.p2_pid1_seg116",
+        "arousal_raw": 3.0,
+        "valence_raw": 3.0,
+        "arousal": 1,
+        "valence": 1,
+        "joint_name": "HAHV",
+        "joint_label": 3
+      },
+      {
+        "sample_id": "p1.p2_pid1_seg117",
+        "arousal_raw": 2.9333333333333336,
+        "valence_raw": 3.0,
+        "arousal": 0,
+        "valence": 1,
+        "joint_name": "LAHV",
+        "joint_label": 1
+      },
+      {
+        "sample_id": "p1.p2_pid1_seg153",
+        "arousal_raw": 3.266666666666667,
+        "valence_raw": 3.0,
+        "arousal": 1,
+        "valence": 1,
+        "joint_name": "HAHV",
+        "joint_label": 3
+      },
+      {
+        "sample_id": "p1.p2_pid1_seg156",
+        "arousal_raw": 3.2,
+        "valence_raw": 3.0,
+        "arousal": 1,
+        "valence": 1,
+        "joint_name": "HAHV",
+        "joint_label": 3
+      },
+      {
+        "sample_id": "p1.p2_pid2_seg000",
+        "arousal_raw": 3.266666666666667,
+        "valence_raw": 3.0,
+        "arousal": 1,
+        "valence": 1,
+        "joint_name": "HAHV",
+        "joint_label": 3
+      },
+      {
+        "sample_id": "p1.p2_pid2_seg014",
+        "arousal_raw": 3.2,
+        "valence_raw": 3.0666666666666664,
+        "arousal": 1,
+        "valence": 1,
+        "joint_name": "HAHV",
+        "joint_label": 3
+      },
+      {
+        "sample_id": "p1.p2_pid2_seg044",
+        "arousal_raw": 3.466666666666667,
+        "valence_raw": 3.333333333333333,
+        "arousal": 1,
+        "valence": 1,
+        "joint_name": "HAHV",
+        "joint_label": 3
+      },
+      {
+        "sample_id": "p1.p2_pid2_seg047",
+        "arousal_raw": 3.4,
+        "valence_raw": 3.333333333333333,
+        "arousal": 1,
+        "valence": 1,
+        "joint_name": "HAHV",
+        "joint_label": 3
+      },
+      {
+        "sample_id": "p1.p2_pid2_seg049",
+        "arousal_raw": 3.533333333333333,
+        "valence_raw": 3.266666666666667,
+        "arousal": 1,
+        "valence": 1,
+        "joint_name": "HAHV",
+        "joint_label": 3
+      },
+      {
+        "sample_id": "p1.p2_pid2_seg054",
+        "arousal_raw": 3.533333333333333,
+        "valence_raw": 3.266666666666667,
+        "arousal": 1,
+        "valence": 1,
+        "joint_name": "HAHV",
+        "joint_label": 3
+      },
+      {
+        "sample_id": "p1.p2_pid2_seg060",
+        "arousal_raw": 3.333333333333333,
+        "valence_raw": 3.333333333333333,
+        "arousal": 1,
+        "valence": 1,
+        "joint_name": "HAHV",
+        "joint_label": 3
+      },
+      {
+        "sample_id": "p1.p2_pid2_seg062",
+        "arousal_raw": 3.333333333333333,
+        "valence_raw": 3.0,
+        "arousal": 1,
+        "valence": 1,
+        "joint_name": "HAHV",
+        "joint_label": 3
+      },
+      {
+        "sample_id": "p1.p2_pid2_seg090",
+        "arousal_raw": 3.0,
+        "valence_raw": 3.0,
+        "arousal": 1,
+        "valence": 1,
+        "joint_name": "HAHV",
+        "joint_label": 3
+      },
+      {
+        "sample_id": "p1.p2_pid2_seg099",
+        "arousal_raw": 3.1333333333333333,
+        "valence_raw": 3.4,
+        "arousal": 1,
+        "valence": 1,
+        "joint_name": "HAHV",
+        "joint_label": 3
+      },
+      {
+        "sample_id": "p1.p2_pid2_seg102",
+        "arousal_raw": 3.266666666666667,
+        "valence_raw": 3.4,
+        "arousal": 1,
+        "valence": 1,
+        "joint_name": "HAHV",
+        "joint_label": 3
+      },
+      {
+        "sample_id": "p1.p2_pid2_seg129",
+        "arousal_raw": 3.333333333333333,
+        "valence_raw": 3.333333333333333,
+        "arousal": 1,
+        "valence": 1,
+        "joint_name": "HAHV",
+        "joint_label": 3
+      },
+      {
+        "sample_id": "p1.p2_pid2_seg138",
+        "arousal_raw": 3.333333333333333,
+        "valence_raw": 3.0,
+        "arousal": 1,
+        "valence": 1,
+        "joint_name": "HAHV",
+        "joint_label": 3
+      },
+      {
+        "sample_id": "p11.p12_pid11_seg019",
+        "arousal_raw": 2.6666666666666665,
+        "valence_raw": 3.0,
+        "arousal": 0,
+        "valence": 1,
+        "joint_name": "LAHV",
+        "joint_label": 1
+      },
+      {
+        "sample_id": "p11.p12_pid11_seg024",
+        "arousal_raw": 2.6666666666666665,
+        "valence_raw": 3.0666666666666664,
+        "arousal": 0,
+        "valence": 1,
+        "joint_name": "LAHV",
+        "joint_label": 1
+      },
+      {
+        "sample_id": "p11.p12_pid11_seg029",
+        "arousal_raw": 3.0666666666666664,
+        "valence_raw": 3.0666666666666664,
+        "arousal": 1,
+        "valence": 1,
+        "joint_name": "HAHV",
+        "joint_label": 3
+      },
+      {
+        "sample_id": "p11.p12_pid11_seg032",
+        "arousal_raw": 3.1333333333333333,
+        "valence_raw": 3.0666666666666664,
+        "arousal": 1,
+        "valence": 1,
+        "joint_name": "HAHV",
+        "joint_label": 3
+      },
+      {
+        "sample_id": "p11.p12_pid11_seg039",
+        "arousal_raw": 3.4,
+        "valence_raw": 2.8666666666666667,
+        "arousal": 1,
+        "valence": 0,
+        "joint_name": "HALV",
+        "joint_label": 2
+      },
+      {
+        "sample_id": "p11.p12_pid11_seg084",
+        "arousal_raw": 3.0,
+        "valence_raw": 3.0666666666666664,
+        "arousal": 1,
+        "valence": 1,
+        "joint_name": "HAHV",
+        "joint_label": 3
+      },
+      {
+        "sample_id": "p11.p12_pid11_seg108",
+        "arousal_raw": 2.6666666666666665,
+        "valence_raw": 3.0666666666666664,
+        "arousal": 0,
+        "valence": 1,
+        "joint_name": "LAHV",
+        "joint_label": 1
+      }
+    ]
+  },
+  "train_val_test_use_same_dataset_label_function": true,
+  "multiple_label_to_id_definitions_found": false,
+  "notes": [
+    "speech_branch/labels.py is the shared function; dataset.py recomputes and validates it.",
+    "The project code is internally consistent but ID 1/2 names are opposite to the requested canonical order."
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "modality_scope": "audio only; no physiological signal code or files are used by this project",
+  "train": {
+    "sample_count": 30,
+    "shape": [
+      80000
+    ],
+    "dtype": "torch.float32",
+    "min": -0.80438232421875,
+    "max": 0.813201904296875,
+    "mean": -0.0005101148854009807,
+    "std": 0.049855511635541916,
+    "nan_count": 0,
+    "inf_count": 0,
+    "all_zero_samples": 0,
+    "constant_samples": 0,
+    "sample_rate": 16000,
+    "channels": "mono after load_wav"
+  },
+  "val": {
+    "sample_count": 30,
+    "shape": [
+      80000
+    ],
+    "dtype": "torch.float32",
+    "min": -0.982574462890625,
+    "max": 0.999969482421875,
+    "mean": -0.00047759865992702544,
+    "std": 0.07600722461938858,
+    "nan_count": 0,
+    "inf_count": 0,
+    "all_zero_samples": 0,
+    "constant_samples": 0,
+    "sample_rate": 16000,
+    "channels": "mono after load_wav"
+  },
+  "test": {
+    "sample_count": 30,
+    "shape": [
+      80000
+    ],
+    "dtype": "torch.float32",
+    "min": -1.0,
+    "max": 0.999969482421875,
+    "mean": -0.0005021338001824915,
+    "std": 0.09250358492136002,
+    "nan_count": 0,
+    "inf_count": 0,
+    "all_zero_samples": 0,
+    "constant_samples": 0,
+    "sample_rate": 16000,
+    "channels": "mono after load_wav"
+  },
+  "noise_audit": {
+    "enabled_in_primary_config": true,
+    "train_is_epoch_random": true,
+    "val_test_are_sample_id_deterministic": true,
+    "val_test_repeated_same_sample_expected_equal": true,
+    "snr_measurements": [
+      {
+        "target_snr_db": -5.0,
+        "measured_snr_db": -5.0000008087399035,
+        "absolute_error_db": 8.087399034906184e-07,
+        "finite": true
+      },
+      {
+        "target_snr_db": 0.0,
+        "measured_snr_db": -1.0354387945871882e-06,
+        "absolute_error_db": 1.0354387945871882e-06,
+        "finite": true
+      },
+      {
+        "target_snr_db": 5.0,
+        "measured_snr_db": 4.9999994845234745,
+        "absolute_error_db": 5.154765254644644e-07,
+        "finite": true
+      },
+      {
+        "target_snr_db": 10.0,
+        "measured_snr_db": 9.999999450463507,
+        "absolute_error_db": 5.495364927554647e-07,
+        "finite": true
+      },
+      {
+        "target_snr_db": 15.0,
+        "measured_snr_db": 14.99999900713014,
+        "absolute_error_db": 9.928698592176488e-07,
+        "finite": true
+      }
+    ],
+    "noise_files_in_primary_config": [
+      "datasets\\noise\\babble.wav",
+      "datasets\\noise\\f16.wav",
+      "datasets\\noise\\factory1.wav",
+      "datasets\\noise\\hfchannel.wav",
+      "datasets\\noise\\volvo.wav"
+    ],
+    "note": "Primary checkpoint was evaluated below with noise disabled to satisfy no-augmentation comparison."
+  }
+}

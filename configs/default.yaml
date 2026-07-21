@@ -1,0 +1,64 @@
+seed: 42
+device: auto
+
+data:
+  mode: pre_noised  # pre_noised or online_mix
+  # K-EmoCon rule: raw score 1,2 -> Low; 3,4,5 -> High.
+  va_label_scheme: k_emocon_1_5
+  emotion_threshold: 3.0
+  train_csv: data/train.csv
+  valid_csv: data/valid.csv
+  test_csv: data/test.csv
+  noise_dir: data/noises
+  sample_rate: 16000
+  clip_seconds: 6.0
+  num_workers: 0
+  batch_size: 4
+  # Fixed choices make validation/test online mixing reproducible.
+  snr_choices: [-5, 0, 5, 10, 15]
+  noise_classes: [babble, cafe, car, factory, street]
+
+model:
+  pretrained_name: microsoft/wavlm-base-plus
+  # Set false for the WavLM + joint_head ablation.
+  use_post_wavlm_modules: true
+  noise_layers: [1, 2, 3, 4]
+  emotion_layers: [3, 6, 9, 12]
+  freeze_encoder: true
+  unfreeze_top_n: 0
+  dropout: 0.1
+  hidden_dim: 256
+  noise_condition_dim: 128
+  joint_num_classes: 4
+  noise_classes: 5
+
+train:
+  epochs: 20
+  lr_encoder: 1.0e-5
+  lr_new: 1.0e-4
+  weight_decay: 1.0e-4
+  grad_clip: 1.0
+  lambda_noise: 0.05
+  lambda_snr: 0.02
+  snr_mean: 7.0
+  snr_std: 7.0
+  auto_output_dir: false
+  output_dir: checkpoints
+  resume: null
+
+loss:
+  lambda_joint: 1.0
+  lambda_noise: 0.05
+  lambda_snr: 0.02
+  joint_loss_type: focal
+  joint_focal_gamma: 2.0
+  use_joint_class_weights: false
+
+checkpoint:
+  selection_metric: val_joint_macro_f1
+  allow_partial_load: false
+
+logging:
+  save_predictions: true
+  save_confusion_matrices: true
+  save_group_metrics: true
